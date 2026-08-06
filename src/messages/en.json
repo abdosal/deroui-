@@ -19,7 +19,7 @@
     "contact": "Contact",
     "whatsapp": "Contact LEONARDCARS on WhatsApp",
     "phone": "Call LEONARDCARS",
-    "bookNow": "Book now",
+    "bookNow": "Book a car",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
@@ -47,7 +47,7 @@
     "pickupTime": "Time",
     "returnDate": "Return date",
     "returnTime": "Return time",
-    "search": "Send via WhatsApp",
+    "search": "Search for a car",
     "differentReturn": "Return at another airport",
     "moreOptions": "More options",
     "returnAirport": "Return airport",
@@ -82,7 +82,7 @@
     "specification": "Specification",
     "airConditioning": "Air conditioning",
     "withoutAirConditioning": "Without air conditioning",
-    "priceOnRequest": "Price on request",
+    "priceOnRequest": "Ask for the best rate",
     "pricePerDay": "{price} {currency} / day",
     "details": "View details",
     "book": "Book",
@@ -92,10 +92,14 @@
     "hero": {
       "eyebrow": "Your arrival is our starting point",
       "title": "Car rental at airports across Morocco",
+      "mobileTitle": "Car rental from the moment you arrive in Morocco",
       "subtitle": "Your car is ready when you arrive.",
       "description": "Request your vehicle in a few minutes and collect it at the airport. A fast, transparent service for individuals, travellers and businesses.",
-      "viewVehicles": "View our fleet",
-      "whatsapp": "Contact us",
+      "mobileDescription": "Delivery in Casablanca, Marrakech, Agadir and at Morocco’s main airports.",
+      "viewVehicles": "View cars",
+      "chooseDates": "Choose my dates",
+      "whatsapp": "Contact on WhatsApp",
+      "whatsappLabel": "WhatsApp",
       "imageAlt": "LEONARDCARS vehicle outside an airport in Morocco"
     },
     "trust": {
@@ -121,7 +125,7 @@
       "eyebrow": "The fleet",
       "title": "Choose the right car for your journey",
       "description": "Explore seven Citroën, Renault, Hyundai, Peugeot and SEAT models, then request the price and availability for your dates.",
-      "viewAll": "View the full fleet"
+      "viewAll": "View all cars"
     },
     "categories": {
       "eyebrow": "For every journey",
@@ -157,7 +161,8 @@
       "vehicle": "Select your vehicle",
       "send": "Send your request",
       "confirm": "Receive a reply after review",
-      "pickup": "Collect your car upon arrival"
+      "pickup": "Collect your car upon arrival",
+      "mobileConfirm": "Receive confirmation on WhatsApp"
     },
     "featured": {
       "eyebrow": "Featured vehicle",
@@ -228,12 +233,17 @@
       "quote": "Request a quote",
       "imageAlt": "Professional LEONARDCARS service beside a vehicle"
     },
+    "mobileActions": {
+      "label": "Quick actions",
+      "whatsapp": "WhatsApp",
+      "book": "Book"
+    },
     "finalCta": {
       "eyebrow": "Ready for the road?",
       "title": "Your car is ready for your next journey",
       "description": "Send your request in a few minutes. Availability and final terms will be confirmed quickly.",
-      "book": "Make a request",
-      "whatsapp": "Contact us"
+      "book": "Book a car",
+      "whatsapp": "Contact on WhatsApp"
     }
   },
   "Fleet": {

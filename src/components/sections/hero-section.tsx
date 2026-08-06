@@ -16,10 +16,10 @@ export async function HeroSection() {
       <Container className="hero__content">
         <div className="hero__copy">
           <p className="hero__eyebrow">{t("eyebrow")}</p>
-          <h1>{t("title")}</h1>
+          <h1><span className="hero__title-desktop">{t("title")}</span><span className="hero__title-mobile">{t("mobileTitle")}</span></h1>
           <p className="hero__lead">{t("subtitle")}</p>
-          <p className="hero__description">{t("description")}</p>
-          <div className="hero__actions"><ButtonLink href="/voitures">{t("viewVehicles")}<ArrowRight aria-hidden="true" size={19} /></ButtonLink><WhatsAppButton label={t("whatsapp")} /></div>
+          <p className="hero__description"><span className="hero__description-desktop">{t("description")}</span><span className="hero__description-mobile">{t("mobileDescription")}</span></p>
+          <div className="hero__actions"><ButtonLink href="#booking-search"><span className="hero__cta-desktop">{t("viewVehicles")}</span><span className="hero__cta-mobile">{t("chooseDates")}</span><ArrowRight aria-hidden="true" size={19} /></ButtonLink><WhatsAppButton label={t("whatsappLabel")} /></div>
         </div>
         <div className="hero__route" aria-hidden="true"><span>CMN</span><i /><span>RAK</span><i /><span>AGA</span></div>
       </Container>

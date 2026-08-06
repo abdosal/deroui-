@@ -19,7 +19,7 @@
     "contact": "اتصل بنا",
     "whatsapp": "التواصل مع LEONARDCARS عبر واتساب",
     "phone": "الاتصال بـ LEONARDCARS",
-    "bookNow": "اطلب الحجز",
+    "bookNow": "احجز سيارة",
     "openMenu": "فتح القائمة",
     "closeMenu": "إغلاق القائمة"
   },
@@ -47,7 +47,7 @@
     "pickupTime": "الساعة",
     "returnDate": "تاريخ الإرجاع",
     "returnTime": "ساعة الإرجاع",
-    "search": "الإرسال عبر واتساب",
+    "search": "البحث عن سيارة",
     "differentReturn": "الإرجاع في مطار آخر",
     "moreOptions": "خيارات إضافية",
     "returnAirport": "مطار الإرجاع",
@@ -82,7 +82,7 @@
     "specification": "المواصفة",
     "airConditioning": "مكيف الهواء",
     "withoutAirConditioning": "بدون مكيف",
-    "priceOnRequest": "السعر عند الطلب",
+    "priceOnRequest": "اطلب أفضل سعر",
     "pricePerDay": "{price} {currency} / اليوم",
     "details": "عرض التفاصيل",
     "book": "اطلبها",
@@ -92,10 +92,14 @@
     "hero": {
       "eyebrow": "وصولك هو نقطة انطلاقنا",
       "title": "كراء السيارات في مطارات المغرب",
+      "mobileTitle": "كراء سيارة فور وصولك إلى المغرب",
       "subtitle": "سيارتك في انتظارك عند الوصول.",
       "description": "اطلب سيارتك في دقائق واستلمها في المطار. خدمة سريعة وواضحة للأفراد والمسافرين والشركات.",
-      "viewVehicles": "عرض سياراتنا",
-      "whatsapp": "اتصل بنا",
+      "mobileDescription": "التسليم في الدار البيضاء ومراكش وأكادير وأهم مطارات المغرب.",
+      "viewVehicles": "عرض السيارات",
+      "chooseDates": "اختيار التواريخ",
+      "whatsapp": "تواصل عبر واتساب",
+      "whatsappLabel": "واتساب",
       "imageAlt": "سيارة LEONARDCARS أمام مطار في المغرب"
     },
     "trust": {
@@ -121,7 +125,7 @@
       "eyebrow": "أسطول السيارات",
       "title": "اختر السيارة المناسبة لرحلتك",
       "description": "اكتشف سبعة طرازات من Citroën وRenault وHyundai وPeugeot وSEAT، ثم اطلب السعر والتوفر حسب تواريخك.",
-      "viewAll": "عرض كل السيارات"
+      "viewAll": "عرض جميع السيارات"
     },
     "categories": {
       "eyebrow": "لكل رحلة",
@@ -157,7 +161,8 @@
       "vehicle": "اختر السيارة",
       "send": "أرسل طلبك",
       "confirm": "توصل برد بعد المراجعة",
-      "pickup": "استلم السيارة عند الوصول"
+      "pickup": "استلم السيارة عند الوصول",
+      "mobileConfirm": "توصل بالتأكيد عبر واتساب"
     },
     "featured": {
       "eyebrow": "سيارة مميزة",
@@ -228,12 +233,17 @@
       "quote": "طلب عرض",
       "imageAlt": "خدمة LEONARDCARS المهنية قرب سيارة"
     },
+    "mobileActions": {
+      "label": "إجراءات سريعة",
+      "whatsapp": "واتساب",
+      "book": "احجز"
+    },
     "finalCta": {
       "eyebrow": "جاهز للطريق؟",
       "title": "سيارتك جاهزة لرحلتك القادمة",
       "description": "أرسل طلبك في دقائق. سنؤكد التوفر والشروط النهائية بسرعة.",
-      "book": "إرسال طلب حجز",
-      "whatsapp": "اتصل بنا"
+      "book": "احجز سيارة",
+      "whatsapp": "تواصل عبر واتساب"
     }
   },
   "Fleet": {

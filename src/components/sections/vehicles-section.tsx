@@ -9,5 +9,5 @@ import { Link } from "@/i18n/navigation";
 
 export async function VehiclesSection() {
   const t = await getTranslations("Home.vehicles");
-  return <section className="section"><Container><div className="section-top"><SectionHeading eyebrow={t("eyebrow")} title={t("title")} description={t("description")} /><Link className="section-link" href="/voitures">{t("viewAll")}<ArrowRight aria-hidden="true" size={18} /></Link></div><VehicleGrid vehicles={vehicles.filter((vehicle) => vehicle.featured).slice(0, 6)} /></Container></section>;
+  return <section className="section home-vehicles"><Container><div className="section-top"><SectionHeading eyebrow={t("eyebrow")} title={t("title")} description={t("description")} /><Link className="section-link" href="/voitures">{t("viewAll")}<ArrowRight aria-hidden="true" size={18} /></Link></div><VehicleGrid vehicles={vehicles.filter((vehicle) => vehicle.featured).slice(0, 6)} /></Container></section>;
 }

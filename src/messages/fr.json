@@ -19,7 +19,7 @@
     "contact": "Contact",
     "whatsapp": "Contacter LEONARDCARS sur WhatsApp",
     "phone": "Appeler LEONARDCARS",
-    "bookNow": "Réserver maintenant",
+    "bookNow": "Réserver une voiture",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu"
   },
@@ -47,7 +47,7 @@
     "pickupTime": "Heure",
     "returnDate": "Date de retour",
     "returnTime": "Heure de retour",
-    "search": "Envoyer sur WhatsApp",
+    "search": "Rechercher une voiture",
     "differentReturn": "Retour dans un autre aéroport",
     "moreOptions": "Plus d’options",
     "returnAirport": "Aéroport de retour",
@@ -82,7 +82,7 @@
     "specification": "Caractéristique",
     "airConditioning": "Climatisation",
     "withoutAirConditioning": "Sans climatisation",
-    "priceOnRequest": "Tarif sur demande",
+    "priceOnRequest": "Demander le meilleur tarif",
     "pricePerDay": "{price} {currency} / jour",
     "details": "Voir les détails",
     "book": "Réserver",
@@ -92,10 +92,14 @@
     "hero": {
       "eyebrow": "Votre arrivée, notre point de départ",
       "title": "Location de voiture dans les aéroports du Maroc",
+      "mobileTitle": "Location de voiture dès votre arrivée au Maroc",
       "subtitle": "Votre voiture vous attend dès votre arrivée.",
       "description": "Réservez votre véhicule en quelques minutes et récupérez-le directement à l’aéroport. Un service rapide, transparent et adapté aux particuliers, touristes et entreprises.",
-      "viewVehicles": "Voir notre flotte",
-      "whatsapp": "Nous contacter",
+      "mobileDescription": "Livraison à Casablanca, Marrakech, Agadir et dans les principaux aéroports du Maroc.",
+      "viewVehicles": "Voir les voitures",
+      "chooseDates": "Choisir mes dates",
+      "whatsapp": "Contacter sur WhatsApp",
+      "whatsappLabel": "WhatsApp",
       "imageAlt": "Véhicule LEONARDCARS devant un aéroport au Maroc"
     },
     "trust": {
@@ -121,7 +125,7 @@
       "eyebrow": "La flotte",
       "title": "Choisissez la voiture adaptée à votre voyage",
       "description": "Découvrez sept modèles de Citroën, Renault, Hyundai, Peugeot et SEAT, puis demandez le tarif et la disponibilité pour vos dates.",
-      "viewAll": "Voir toute la flotte"
+      "viewAll": "Voir toutes les voitures"
     },
     "categories": {
       "eyebrow": "Pour chaque trajet",
@@ -157,7 +161,8 @@
       "vehicle": "Sélectionnez votre véhicule",
       "send": "Envoyez votre demande",
       "confirm": "Recevez une réponse après vérification",
-      "pickup": "Récupérez votre voiture à votre arrivée"
+      "pickup": "Récupérez votre voiture à votre arrivée",
+      "mobileConfirm": "Recevez votre confirmation sur WhatsApp"
     },
     "featured": {
       "eyebrow": "Véhicule mis en avant",
@@ -228,12 +233,17 @@
       "quote": "Demander un devis",
       "imageAlt": "Service professionnel LEONARDCARS près d’un véhicule"
     },
+    "mobileActions": {
+      "label": "Actions rapides",
+      "whatsapp": "WhatsApp",
+      "book": "Réserver"
+    },
     "finalCta": {
       "eyebrow": "Prêt à prendre la route ?",
       "title": "Votre voiture est prête pour votre prochain voyage",
       "description": "Envoyez votre demande en quelques minutes. La disponibilité et les conditions finales vous seront confirmées rapidement.",
-      "book": "Faire une réservation",
-      "whatsapp": "Nous contacter"
+      "book": "Réserver une voiture",
+      "whatsapp": "Contacter sur WhatsApp"
     }
   },
   "Fleet": {

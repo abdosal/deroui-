@@ -6,6 +6,7 @@ import { FormEvent, useState } from "react";
 
 import { airports, getLocalizedAirportLabel } from "@/data/airports";
 import { createSearchWhatsAppUrl } from "@/lib/whatsapp";
+import { cn } from "@/lib/utils";
 
 export function BookingSearchForm() {
   const t = useTranslations("BookingSearch");
@@ -55,7 +56,7 @@ export function BookingSearchForm() {
   const today = new Date().toISOString().slice(0, 10);
 
   return (
-    <form className="booking-search" onSubmit={handleSubmit} noValidate>
+    <form id="booking-search" className={cn("booking-search", showOptions && "booking-search--options-open")} onSubmit={handleSubmit} noValidate>
       <div className="booking-search__grid">
         <label className="field field--airport">
           <span>{t("pickupAirport")}</span>
@@ -65,7 +66,7 @@ export function BookingSearchForm() {
           <span>{t("pickupDate")}</span>
           <span className="field__control"><CalendarDays aria-hidden="true" size={18} /><input name="pickupDate" type="date" min={today} required /></span>
         </label>
-        <label className="field field--time">
+        <label className="field field--time booking-search__advanced-field">
           <span>{t("pickupTime")}</span>
           <span className="field__control"><Clock3 aria-hidden="true" size={18} /><input name="pickupTime" type="time" defaultValue="10:00" required /></span>
         </label>
@@ -73,7 +74,7 @@ export function BookingSearchForm() {
           <span>{t("returnDate")}</span>
           <span className="field__control"><CalendarDays aria-hidden="true" size={18} /><input name="returnDate" type="date" min={today} required /></span>
         </label>
-        <label className="field field--time">
+        <label className="field field--time booking-search__advanced-field">
           <span>{t("returnTime")}</span>
           <span className="field__control"><Clock3 aria-hidden="true" size={18} /><input name="returnTime" type="time" defaultValue="10:00" required /></span>
         </label>
@@ -82,7 +83,7 @@ export function BookingSearchForm() {
 
       <div className="booking-search__options">
         <label className="check-control"><input type="checkbox" checked={differentReturn} onChange={(event) => setDifferentReturn(event.target.checked)} /><span>{t("differentReturn")}</span></label>
-        <button type="button" className="text-action" aria-expanded={showOptions} onClick={() => setShowOptions((value) => !value)}>{t("moreOptions")}<ChevronDown aria-hidden="true" size={17} /></button>
+        <button type="button" className="text-action" aria-expanded={showOptions} aria-controls="booking-advanced-options" onClick={() => setShowOptions((value) => !value)}>{t("moreOptions")}<ChevronDown aria-hidden="true" size={17} /></button>
       </div>
 
       {differentReturn ? (
@@ -93,7 +94,7 @@ export function BookingSearchForm() {
       ) : null}
 
       {showOptions ? (
-        <label className="field booking-search__extra"><span>{t("vehicleCategory")}</span><span className="field__control"><select name="category" defaultValue=""><option value="">{t("optional")}</option><option value={t("categories.economy")}>{t("categories.economy")}</option><option value={t("categories.city")}>{t("categories.city")}</option><option value={t("categories.automatic")}>{t("categories.automatic")}</option><option value={t("categories.suv")}>{t("categories.suv")}</option></select><ChevronDown aria-hidden="true" size={16} /></span></label>
+        <div id="booking-advanced-options" className="booking-search__advanced-options"><label className="field booking-search__extra"><span>{t("vehicleCategory")}</span><span className="field__control"><select name="category" defaultValue=""><option value="">{t("optional")}</option><option value={t("categories.economy")}>{t("categories.economy")}</option><option value={t("categories.city")}>{t("categories.city")}</option><option value={t("categories.automatic")}>{t("categories.automatic")}</option><option value={t("categories.suv")}>{t("categories.suv")}</option></select><ChevronDown aria-hidden="true" size={16} /></span></label></div>
       ) : null}
 
       {error ? <p className="form-error" role="alert">{error}</p> : null}

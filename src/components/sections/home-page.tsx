@@ -11,7 +11,8 @@ import { TrustStrip } from "@/components/sections/trust-strip";
 import { VerifiedInformationSection } from "@/components/sections/verified-information-section";
 import { VehiclesSection } from "@/components/sections/vehicles-section";
 import { WhyChooseUs } from "@/components/sections/why-choose-us";
+import { MobileActionBar } from "@/components/layout/mobile-action-bar";
 
 export function HomePage() {
-  return <main id="main-content"><HeroSection /><TrustStrip /><VehiclesSection /><CategoriesSection /><AirportsSection /><BookingSteps /><FeaturedVehicle /><WhyChooseUs /><FinalCta /><VerifiedInformationSection /><BusinessSection /><GuidesSection /><FaqSection /></main>;
+  return <main id="main-content" className="home-page"><HeroSection /><TrustStrip /><VehiclesSection /><CategoriesSection /><AirportsSection /><BookingSteps /><div className="home-desktop-only"><FeaturedVehicle /><WhyChooseUs /><VerifiedInformationSection /><BusinessSection /><GuidesSection /></div><FaqSection /><FinalCta /><MobileActionBar /></main>;
 }
