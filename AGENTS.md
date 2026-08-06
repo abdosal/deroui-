@@ -1,0 +1,21 @@
+# Règles permanentes du projet LEONARDCARS
+
+- Le projet appartient à LEONARDCARS.
+- La marque est toujours écrite LEONARDCARS.
+- Le projet utilise Next.js, App Router, TypeScript et Tailwind CSS.
+- Le français est la langue par défaut.
+- Le site doit supporter FR, EN et AR avec RTL.
+- Utiliser en priorité les images présentes dans `public/images`.
+- Ne jamais télécharger ou générer une image sans demande explicite.
+- Ne jamais inventer des prix, avis, statistiques ou coordonnées.
+- Ne jamais affirmer qu’une réservation est définitivement confirmée si elle est seulement envoyée par EmailJS.
+- Employer « demande de réservation » ou « confirmation rapide par email ou WhatsApp ».
+- Le site doit rester responsive, accessible, rapide et optimisé pour le SEO.
+- Utiliser `next/image` pour les images du site.
+- Utiliser `next/link` pour les liens internes. Les liens localisés peuvent passer par l’adaptateur `next-intl` fondé sur `next/link`.
+- Conserver une architecture modulaire.
+- Éviter les composants dépassant une taille raisonnable.
+- Séparer les données métier de la présentation.
+- Ne pas créer un design ressemblant à un template générique.
+- Ne pas modifier les fichiers originaux présents dans `public/images/source-originals`.
+- Exécuter le lint et le build après toute modification importante.

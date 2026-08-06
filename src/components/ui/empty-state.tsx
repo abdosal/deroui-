@@ -1,0 +1,13 @@
+import { CircleAlert } from "lucide-react";
+
+export function EmptyState({ title, description }: { title: string; description: string }) {
+  return (
+    <div className="empty-state" role="status">
+      <CircleAlert aria-hidden="true" size={28} />
+      <div>
+        <h3>{title}</h3>
+        <p>{description}</p>
+      </div>
+    </div>
+  );
+}

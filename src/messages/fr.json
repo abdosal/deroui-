@@ -1,0 +1,826 @@
+{
+  "Navigation": {
+    "languages": "Langues",
+    "languageNames": {
+      "fr": "Français",
+      "en": "Anglais",
+      "ar": "Arabe"
+    },
+    "homeAria": "Accueil LEONARDCARS",
+    "mainNavigation": "Navigation principale",
+    "mobileNavigation": "Navigation mobile",
+    "home": "Accueil",
+    "vehicles": "Nos voitures",
+    "airports": "Aéroports",
+    "services": "Services",
+    "about": "À propos",
+    "faq": "FAQ",
+    "guides": "Guides",
+    "contact": "Contact",
+    "whatsapp": "Contacter LEONARDCARS sur WhatsApp",
+    "phone": "Appeler LEONARDCARS",
+    "bookNow": "Réserver maintenant",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "Footer": {
+    "description": "Location de voitures avec livraison et récupération dans les aéroports du Maroc. Envoyez une demande et attendez la réponse de notre équipe après vérification.",
+    "navigation": "Navigation",
+    "services": "Services",
+    "airports": "Aéroports",
+    "rights": "Tous droits réservés.",
+    "terms": "Conditions de location",
+    "privacy": "Politique de confidentialité"
+  },
+  "Common": {
+    "home": "Accueil",
+    "sendRequest": "Envoyer une demande",
+    "yes": "Oui",
+    "no": "Non",
+    "loading": "Chargement…",
+    "skipToContent": "Aller au contenu"
+  },
+  "BookingSearch": {
+    "pickupAirport": "Aéroport de prise en charge",
+    "selectAirport": "Choisissez un aéroport",
+    "pickupDate": "Date de prise en charge",
+    "pickupTime": "Heure",
+    "returnDate": "Date de retour",
+    "returnTime": "Heure de retour",
+    "search": "Envoyer sur WhatsApp",
+    "differentReturn": "Retour dans un autre aéroport",
+    "moreOptions": "Plus d’options",
+    "returnAirport": "Aéroport de retour",
+    "vehicleCategory": "Catégorie de véhicule",
+    "optional": "Optionnel",
+    "categories": {
+      "economy": "Économique",
+      "city": "Citadine",
+      "automatic": "Automatique",
+      "suv": "SUV et 4x4"
+    },
+    "errors": {
+      "requiredAirport": "Choisissez l’aéroport de prise en charge.",
+      "requiredDates": "Renseignez les dates de prise en charge et de retour.",
+      "returnAfterPickup": "La date de retour doit être postérieure à la prise en charge."
+    }
+  },
+  "Vehicles": {
+    "seats": "{count} places",
+    "doors": "{count} portes",
+    "luggage": "{count} bagages",
+    "transmission": {
+      "manual": "Manuelle",
+      "automatic": "Automatique"
+    },
+    "fuel": {
+      "petrol": "Essence",
+      "diesel": "Diesel",
+      "hybrid": "Hybride",
+      "electric": "Électrique"
+    },
+    "specification": "Caractéristique",
+    "airConditioning": "Climatisation",
+    "withoutAirConditioning": "Sans climatisation",
+    "priceOnRequest": "Tarif sur demande",
+    "pricePerDay": "{price} {currency} / jour",
+    "details": "Voir les détails",
+    "book": "Réserver",
+    "imageAlt": "Vue du véhicule {vehicle}"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Votre arrivée, notre point de départ",
+      "title": "Location de voiture dans les aéroports du Maroc",
+      "subtitle": "Votre voiture vous attend dès votre arrivée.",
+      "description": "Réservez votre véhicule en quelques minutes et récupérez-le directement à l’aéroport. Un service rapide, transparent et adapté aux particuliers, touristes et entreprises.",
+      "viewVehicles": "Voir notre flotte",
+      "whatsapp": "Nous contacter",
+      "imageAlt": "Véhicule LEONARDCARS devant un aéroport au Maroc"
+    },
+    "trust": {
+      "label": "Les engagements LEONARDCARS",
+      "airport": {
+        "title": "Livraison aéroport",
+        "description": "Casablanca, Marrakech, Agadir, Tanger, Rabat et Fès"
+      },
+      "whatsapp": {
+        "title": "Assistance rapide",
+        "description": "Réponse après vérification de la demande"
+      },
+      "transparent": {
+        "title": "Tarifs transparents",
+        "description": "Montant communiqué avant validation"
+      },
+      "fleet": {
+        "title": "Flotte contrôlée",
+        "description": "Détails confirmés avec votre demande"
+      }
+    },
+    "vehicles": {
+      "eyebrow": "La flotte",
+      "title": "Choisissez la voiture adaptée à votre voyage",
+      "description": "Découvrez sept modèles de Citroën, Renault, Hyundai, Peugeot et SEAT, puis demandez le tarif et la disponibilité pour vos dates.",
+      "viewAll": "Voir toute la flotte"
+    },
+    "categories": {
+      "eyebrow": "Pour chaque trajet",
+      "title": "Nos catégories de véhicules",
+      "description": "Choisissez une citadine, une berline, un SUV ou un modèle automatique selon votre trajet et le nombre de passagers.",
+      "economy": "Économique",
+      "economyDescription": "Pour maîtriser votre budget",
+      "city": "Citadine",
+      "cityDescription": "Agile pour les trajets urbains",
+      "automatic": "Automatique",
+      "automaticDescription": "Conduite simple et fluide",
+      "suv": "SUV et 4x4",
+      "suvDescription": "Espace et polyvalence",
+      "family": "Familiale",
+      "familyDescription": "Pour voyager à plusieurs",
+      "premium": "Premium",
+      "premiumDescription": "Une demande plus exclusive",
+      "explore": "Explorer",
+      "imageAlt": "Catégorie de véhicules {category}"
+    },
+    "airports": {
+      "eyebrow": "À votre arrivée",
+      "title": "Votre voiture à votre arrivée",
+      "description": "Préparez une livraison ou une récupération à Casablanca Mohammed V, Marrakech Ménara, Agadir Al Massira, Tanger Ibn Battouta, Rabat-Salé ou Fès-Saïs.",
+      "delivery": "Livraison et récupération disponibles",
+      "viewAll": "Voir tous les aéroports"
+    },
+    "steps": {
+      "eyebrow": "Un trajet clair",
+      "title": "Une réservation simple, du début à la fin",
+      "description": "La demande est vérifiée avant toute confirmation finale.",
+      "choose": "Choisissez votre aéroport et vos dates",
+      "vehicle": "Sélectionnez votre véhicule",
+      "send": "Envoyez votre demande",
+      "confirm": "Recevez une réponse après vérification",
+      "pickup": "Récupérez votre voiture à votre arrivée"
+    },
+    "featured": {
+      "eyebrow": "Véhicule mis en avant",
+      "description": "Une berline cinq places et quatre portes adaptée aux trajets urbains, professionnels et interurbains.",
+      "requestChecked": "Disponibilité vérifiée après demande",
+      "priceOnRequest": "Tarif sur demande",
+      "book": "Envoyer une demande",
+      "imageAlt": "{vehicle} présenté par LEONARDCARS"
+    },
+    "why": {
+      "eyebrow": "Une expérience sereine",
+      "title": "Pourquoi choisir LEONARDCARS ?",
+      "description": "Un service de location pensé autour de votre arrivée, avec des informations claires et un accompagnement humain.",
+      "imageAlt": "Représentant LEONARDCARS accueillant un client près d’un véhicule",
+      "airports": {
+        "title": "Livraison dans les aéroports",
+        "description": "Un point de rencontre est communiqué après confirmation."
+      },
+      "flexible": {
+        "title": "Prise en charge flexible",
+        "description": "Le retour dans un autre aéroport peut être demandé."
+      },
+      "languages": {
+        "title": "Assistance en plusieurs langues",
+        "description": "Un parcours disponible en français, anglais et arabe."
+      },
+      "transparent": {
+        "title": "Conditions transparentes",
+        "description": "Les éléments applicables sont communiqués avant validation."
+      },
+      "maintained": {
+        "title": "Véhicules contrôlés",
+        "description": "Les détails du véhicule sont vérifiés avec la demande."
+      },
+      "audiences": {
+        "title": "Pour particuliers et professionnels",
+        "description": "Des demandes adaptées aux touristes, résidents et entreprises."
+      }
+    },
+    "verifiedInformation": {
+      "eyebrow": "Informations officielles",
+      "title": "L’essentiel avant de prendre la route",
+      "description": "Des repères vérifiés auprès d’organismes publics marocains, avec un accès direct aux sources.",
+      "source": "Consulter la source officielle",
+      "items": {
+        "documents": {
+          "title": "Documents obligatoires sur la route",
+          "description": "La NARSA cite notamment un permis valide, l’attestation d’assurance, la carte grise et le contrôle technique à jour."
+        },
+        "airports": {
+          "title": "Aéroports identifiés par l’ONDA",
+          "description": "L’ONDA publie les noms officiels des six aéroports présentés sur le site, de Casablanca Mohammed V à Fès-Saïs."
+        },
+        "privacy": {
+          "title": "Protection de vos données",
+          "description": "La loi marocaine 09-08 prévoit des droits d’accès, de rectification et d’opposition sur vos données personnelles."
+        }
+      }
+    },
+    "business": {
+      "eyebrow": "Solutions entreprises",
+      "title": "Des solutions flexibles pour les professionnels",
+      "description": "Préparez une demande adaptée à vos déplacements professionnels et recevez un devis personnalisé.",
+      "duration": "Location courte ou longue durée",
+      "airport": "Livraison dans les aéroports",
+      "vehicles": "Choix de plusieurs véhicules",
+      "communication": "Communication simplifiée",
+      "quote": "Demander un devis",
+      "imageAlt": "Service professionnel LEONARDCARS près d’un véhicule"
+    },
+    "finalCta": {
+      "eyebrow": "Prêt à prendre la route ?",
+      "title": "Votre voiture est prête pour votre prochain voyage",
+      "description": "Envoyez votre demande en quelques minutes. La disponibilité et les conditions finales vous seront confirmées rapidement.",
+      "book": "Faire une réservation",
+      "whatsapp": "Nous contacter"
+    }
+  },
+  "Fleet": {
+    "eyebrow": "Nos véhicules",
+    "title": "Trouvez le véhicule adapté à votre séjour au Maroc",
+    "description": "Comparez les visuels disponibles et envoyez une demande pour confirmer caractéristiques, tarif et disponibilité.",
+    "imageAlt": "Véhicule devant un aéroport au crépuscule",
+    "results": "{count, plural, one {# véhicule} other {# véhicules}}",
+    "availabilityNote": "La disponibilité est confirmée après réception de la demande.",
+    "searchSummary": {
+      "title": "Votre recherche",
+      "airport": "Prise en charge : {airport}",
+      "dates": "Du {pickup} au {return}"
+    },
+    "empty": {
+      "title": "Aucun véhicule ne correspond",
+      "description": "Modifiez vos filtres ou contactez-nous pour préparer une demande personnalisée."
+    },
+    "filters": {
+      "title": "Filtrer la flotte",
+      "search": "Recherche",
+      "searchPlaceholder": "Marque ou modèle",
+      "category": "Catégorie",
+      "transmission": "Transmission",
+      "sort": "Trier par",
+      "all": "Toutes",
+      "automatic": "Automatique",
+      "manual": "Manuelle",
+      "name": "Nom",
+      "brand": "Marque",
+      "apply": "Appliquer les filtres"
+    }
+  },
+  "VehicleDetail": {
+    "eyebrow": "Fiche véhicule",
+    "description": "Consultez le visuel disponible et envoyez une demande pour vérifier les informations finales.",
+    "fleet": "Nos voitures",
+    "requestDescription": "Le tarif, les caractéristiques et la disponibilité sont confirmés individuellement.",
+    "availabilityChecked": "Aucune disponibilité automatique n’est annoncée.",
+    "transmission": "Transmission",
+    "fuel": "Carburant",
+    "seats": "Places",
+    "luggage": "Bagages",
+    "doors": "Portes",
+    "airConditioning": "Climatisation",
+    "specifications": "Caractéristiques",
+    "about": "À propos de {vehicle}",
+    "genericDescription": "Cette fiche présente les caractéristiques générales vérifiées pour {vehicle}. La motorisation, la finition et les équipements exacts du véhicule proposé restent confirmés avec votre demande.",
+    "detailsPending": "Les conditions, équipements, caution, assurance et kilométrage seront communiqués après étude de la demande.",
+    "similar": "Autres véhicules à découvrir"
+  },
+  "Airports": {
+    "eyebrow": "Livraison aéroport",
+    "title": "Location de voiture dans les aéroports du Maroc",
+    "description": "Envoyez une demande de livraison ou de récupération et recevez les détails du point de rencontre après confirmation.",
+    "imageAlt": "Véhicule LEONARDCARS devant l’aéroport Marrakech Menara",
+    "serviceEyebrow": "Un accueil organisé",
+    "serviceTitle": "Votre véhicule au bon endroit, au bon moment",
+    "serviceDescription": "LEONARDCARS organise la livraison et la récupération selon l’aéroport sélectionné. Le point de rencontre précis est transmis après validation.",
+    "serviceImageAlt": "Voyageur arrivant près d’un véhicule à l’aéroport",
+    "delivery": "Livraison et récupération disponibles",
+    "noDeskClaim": "Ce service est une livraison ou une récupération organisée. Il ne signifie pas que LEONARDCARS possède un comptoir ou une agence physique dans l’aéroport."
+  },
+  "AirportDetail": {
+    "airports": "Aéroports",
+    "title": "Location de voiture — {airport}",
+    "description": "Préparez votre demande de véhicule avec livraison ou récupération pour {airport}.",
+    "imageAlt": "Service de véhicule — {airport}",
+    "deliveryEyebrow": "Livraison et récupération",
+    "deliveryTitle": "Votre arrivée à {city}, simplifiée",
+    "deliveryDescription": "Sélectionnez vos dates et votre véhicule. Après vérification, LEONARDCARS transmet les modalités adaptées pour {airport}.",
+    "meetingDetails": "Les détails du point de rencontre sont envoyés après confirmation de la demande.",
+    "serviceImageAlt": "Service de location de voiture à {city}",
+    "steps": {
+      "request": "Envoyez vos dates et votre choix de véhicule",
+      "confirmation": "Recevez la confirmation finale et les modalités",
+      "meeting": "Retrouvez le représentant au point communiqué"
+    },
+    "searchTitle": "Préparer votre demande",
+    "searchDescription": "Renseignez votre arrivée pour consulter la flotte.",
+    "vehiclesTitle": "Véhicules à découvrir",
+    "vehiclesDescription": "Les disponibilités sont vérifiées après envoi de votre demande.",
+    "otherAirports": "Autres aéroports desservis"
+  },
+  "Services": {
+    "eyebrow": "Des solutions utiles",
+    "title": "Nos services de location de voiture",
+    "description": "Des parcours adaptés aux arrivées en aéroport, aux professionnels et aux besoins de plus longue durée.",
+    "imageAlt": "Représentant du service LEONARDCARS",
+    "discover": "Découvrir le service",
+    "airport": {
+      "title": "Livraison dans les aéroports",
+      "description": "Organisez la livraison et la récupération de votre véhicule selon votre arrivée.",
+      "imageAlt": "Livraison d’un véhicule à l’aéroport"
+    },
+    "business": {
+      "title": "Solutions pour entreprises",
+      "description": "Centralisez vos besoins et recevez un devis personnalisé."
+    },
+    "longTerm": {
+      "title": "Location longue durée",
+      "description": "Préparez une demande adaptée à une période prolongée, sans engagement fictif."
+    }
+  },
+  "Guides": {
+    "eyebrow": "Conseils de voyage",
+    "title": "Préparez votre location au Maroc",
+    "description": "Des réponses claires pour organiser votre demande avant l’arrivée.",
+    "heroImageAlt": "Véhicule à l’aéroport au crépuscule",
+    "viewAll": "Voir tous les guides",
+    "read": "Lire le guide",
+    "documents": {
+      "title": "Quels documents faut-il pour louer une voiture au Maroc ?",
+      "excerpt": "Permis, identité et documents du véhicule à connaître avant de prendre la route.",
+      "imageAlt": "Documents préparés pour une location de voiture"
+    },
+    "casablancaAirport": {
+      "title": "Comment récupérer une voiture à l’aéroport de Casablanca ?",
+      "excerpt": "Le déroulement général d’une livraison avec point de rencontre confirmé.",
+      "imageAlt": "Véhicule et voyageur devant un aéroport"
+    },
+    "transmission": {
+      "title": "Automatique ou manuelle : quelle voiture choisir au Maroc ?",
+      "excerpt": "Des critères simples pour choisir selon votre trajet et vos habitudes.",
+      "imageAlt": "Véhicule automatique présenté de trois quarts"
+    },
+    "needVehicle": "Besoin d’un véhicule ?",
+    "needVehicleDescription": "Envoyez vos dates et votre aéroport pour recevoir une proposition vérifiée."
+  },
+  "GuideArticles": {
+    "documents": {
+      "lead": "Préparer vos documents à l’avance facilite la demande de location et les contrôles sur la route.",
+      "sections": [
+        {
+          "title": "Les documents à préparer",
+          "paragraphs": [
+            "Préparez une pièce d’identité et un permis de conduire en cours de validité correspondant à la catégorie du véhicule.",
+            "La NARSA indique aussi que l’attestation d’assurance, la carte grise et le contrôle technique à jour doivent accompagner le véhicule sur la route."
+          ]
+        },
+        {
+          "title": "Avant de signer le contrat",
+          "paragraphs": [
+            "Lisez les conditions applicables à votre profil, notamment l’âge requis par le loueur, la caution, l’assurance, le kilométrage et les moyens de paiement.",
+            "Ne considérez la demande comme finalisée qu’après réception d’une confirmation explicite de LEONARDCARS."
+          ]
+        }
+      ],
+      "notice": "Cette page ne remplace pas les conditions de location qui seront validées avec votre demande."
+    },
+    "casablancaAirport": {
+      "lead": "La récupération à l’aéroport repose sur un point de rencontre communiqué après confirmation, et non sur un comptoir physique annoncé.",
+      "sections": [
+        {
+          "title": "Avant votre arrivée",
+          "paragraphs": [
+            "Indiquez l’aéroport, vos dates, votre heure d’arrivée et, si possible, votre numéro de vol.",
+            "Une fois la disponibilité vérifiée, les modalités et le point de rencontre vous sont transmis."
+          ]
+        },
+        {
+          "title": "En cas de changement de vol",
+          "paragraphs": [
+            "Prévenez LEONARDCARS dès que possible si votre horaire évolue.",
+            "L’équipe vous indique alors les prochaines étapes selon la situation confirmée."
+          ]
+        }
+      ],
+      "notice": "LEONARDCARS présente ce service comme une livraison ou une récupération organisée, sans revendiquer de comptoir dans l’aéroport."
+    },
+    "transmission": {
+      "lead": "Le bon choix dépend surtout de vos habitudes, du trajet prévu et du véhicule réellement disponible.",
+      "sections": [
+        {
+          "title": "Choisir une boîte automatique",
+          "paragraphs": [
+            "Une transmission automatique peut simplifier la conduite dans les zones urbaines ou lors d’un trajet avec de nombreux arrêts.",
+            "Vérifiez toujours que le véhicule proposé correspond bien à la transmission demandée."
+          ]
+        },
+        {
+          "title": "Choisir une boîte manuelle",
+          "paragraphs": [
+            "Une boîte manuelle peut convenir aux conducteurs qui en ont l’habitude et souhaitent garder un contrôle direct des rapports.",
+            "Vérifiez la transmission indiquée dans la proposition avant le départ."
+          ]
+        }
+      ],
+      "notice": "Précisez votre préférence dans le formulaire : la proposition écrite identifiera la transmission du véhicule disponible."
+    }
+  },
+  "Faq": {
+    "eyebrow": "Questions fréquentes",
+    "title": "Tout savoir avant votre demande",
+    "description": "Des réponses utiles fondées sur les sources publiques marocaines et le fonctionnement réel de la demande.",
+    "imageAlt": "Aéroport au crépuscule",
+    "viewAll": "Voir toutes les questions",
+    "documents": {
+      "question": "Quels documents sont nécessaires ?",
+      "answer": "Préparez une pièce d’identité et un permis de conduire en cours de validité. Sur la route, la NARSA exige aussi que le véhicule dispose de son assurance, de sa carte grise et d’un contrôle technique à jour."
+    },
+    "minimumAge": {
+      "question": "Quel est l’âge minimum ?",
+      "answer": "Au Maroc, l’âge légal pour obtenir le permis B est de 18 ans selon la NARSA. Les conditions de location peuvent fixer un âge ou une ancienneté de permis supplémentaires, indiqués dans la proposition avant acceptation."
+    },
+    "deposit": {
+      "question": "Une caution est-elle demandée ?",
+      "answer": "Si une caution s’applique, son montant, son mode de règlement et ses conditions de restitution figurent dans la proposition ou le contrat avant votre acceptation."
+    },
+    "airportPickup": {
+      "question": "Peut-on récupérer la voiture à l’aéroport ?",
+      "answer": "Une demande peut être préparée pour Casablanca Mohammed V, Marrakech Ménara, Agadir Al Massira, Tanger Ibn Battouta, Rabat-Salé ou Fès-Saïs. Le point de rencontre est envoyé après confirmation."
+    },
+    "flightDelay": {
+      "question": "Que se passe-t-il en cas de retard du vol ?",
+      "answer": "Prévenez LEONARDCARS dès que possible. Les prochaines étapes sont adaptées à l’horaire réellement communiqué."
+    },
+    "confirmation": {
+      "question": "Comment confirmer une demande ?",
+      "answer": "Envoyez le formulaire, puis attendez la réponse explicite de l’équipe après vérification de la disponibilité."
+    },
+    "differentReturn": {
+      "question": "Peut-on retourner le véhicule dans un autre aéroport ?",
+      "answer": "Vous pouvez l’indiquer dans le formulaire. La faisabilité et les éventuelles conditions sont vérifiées avec votre demande."
+    },
+    "requestProcess": {
+      "question": "Une référence signifie-t-elle que la réservation est confirmée ?",
+      "answer": "Non. La référence identifie seulement votre demande. La réservation n’est finale qu’après confirmation explicite."
+    },
+    "whatsapp": {
+      "question": "Comment fonctionne la confirmation WhatsApp ?",
+      "answer": "Lorsque le canal WhatsApp est disponible, il ouvre un résumé prérempli de votre demande. L’envoi du message ne réserve pas automatiquement le véhicule : l’équipe confirme ensuite la disponibilité et les modalités."
+    }
+  },
+  "Reservation": {
+    "eyebrow": "Demande de réservation",
+    "title": "Préparez votre location en quelques étapes",
+    "description": "Transmettez les informations utiles. Notre équipe vérifie ensuite la disponibilité et vous adresse la confirmation finale.",
+    "imageAlt": "Véhicule de location à l’aéroport",
+    "noticeTitle": "Une demande, pas une confirmation automatique",
+    "noticeDescription": "L’envoi du formulaire ne bloque pas automatiquement un véhicule. Vous recevez une réponse après vérification.",
+    "steps": {
+      "trip": "Votre trajet",
+      "vehicle": "Votre véhicule",
+      "customer": "Vos coordonnées",
+      "consent": "Votre consentement"
+    },
+    "fields": {
+      "pickupAirport": "Aéroport de prise en charge",
+      "returnAirport": "Aéroport de retour",
+      "pickupDate": "Date de prise en charge",
+      "pickupTime": "Heure de prise en charge",
+      "returnDate": "Date de retour",
+      "returnTime": "Heure de retour",
+      "flightNumber": "Numéro de vol",
+      "vehicle": "Véhicule souhaité",
+      "name": "Nom complet",
+      "email": "Email",
+      "phone": "Téléphone avec indicatif",
+      "country": "Pays",
+      "company": "Entreprise",
+      "message": "Message",
+      "dates": "Dates"
+    },
+    "placeholders": {
+      "airport": "Choisissez un aéroport",
+      "sameAirport": "Même aéroport que le départ",
+      "vehicle": "Choisissez un véhicule",
+      "optional": "Facultatif"
+    },
+    "consent": {
+      "terms": "J’accepte que les conditions applicables me soient communiquées pour validation.",
+      "privacy": "J’ai pris connaissance de la politique de confidentialité.",
+      "contact": "J’autorise LEONARDCARS à me contacter au sujet de cette demande."
+    },
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "name": "Indiquez un nom valide.",
+      "email": "Indiquez une adresse email valide.",
+      "phone": "Indiquez un numéro de téléphone valide.",
+      "messageLength": "Le message est trop long.",
+      "pickupNotPast": "La date de prise en charge ne peut pas être passée.",
+      "terms": "Votre accord est nécessaire.",
+      "privacy": "Veuillez accepter la politique de confidentialité.",
+      "contact": "Votre autorisation de contact est nécessaire.",
+      "returnAfterPickup": "Le retour doit être postérieur à la prise en charge."
+    },
+    "priceOnRequest": "Tarif sur demande",
+    "submit": "Continuer sur WhatsApp",
+    "notFinalConfirmation": "WhatsApp s’ouvre avec toutes les informations préremplies. Appuyez sur Envoyer pour transmettre la demande. La réservation reste soumise à une confirmation explicite."
+  },
+  "Contact": {
+    "eyebrow": "Nous contacter",
+    "title": "Parlons de votre prochaine location",
+    "description": "Appelez LEONARDCARS ou envoyez les informations de votre prochaine location.",
+    "imageAlt": "Représentant LEONARDCARS près d’un véhicule",
+    "directEyebrow": "Coordonnées publiques",
+    "directTitle": "Une réponse humaine et claire",
+    "directDescription": "Retrouvez l’adresse publiée à Casablanca et le numéro de téléphone de LEONARDCARS.",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "email": "Email",
+    "openWhatsApp": "Ouvrir la conversation",
+    "publicSource": "Coordonnées vérifiées dans un annuaire professionnel public le {date}",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "phone": "Téléphone facultatif",
+      "subject": "Objet",
+      "message": "Message",
+      "submit": "Continuer sur WhatsApp",
+      "errors": {
+        "required": "Ce champ est obligatoire.",
+        "email": "Adresse email invalide.",
+        "message": "Écrivez au moins quelques mots.",
+        "tooLong": "Le texte saisi est trop long."
+      },
+      "status": {
+        "success": "WhatsApp s’est ouvert avec votre message. Appuyez sur Envoyer pour le transmettre."
+      }
+    }
+  },
+  "Pages": {
+    "business": {
+      "eyebrow": "Services professionnels",
+      "title": "Location de voitures pour entreprises",
+      "description": "Une demande centralisée pour vos déplacements professionnels au Maroc.",
+      "imageAlt": "Service LEONARDCARS pour professionnels",
+      "introEyebrow": "Un service adaptable",
+      "introTitle": "Des solutions préparées selon vos besoins",
+      "introText": "Partagez la durée, les aéroports et le nombre de véhicules souhaités pour recevoir un devis personnalisé.",
+      "points": [
+        "Location courte ou longue durée",
+        "Livraison à Casablanca, Marrakech, Agadir, Tanger, Rabat et Fès",
+        "Communication simplifiée"
+      ],
+      "sections": [
+        {
+          "title": "Définir le besoin",
+          "text": "Précisez les trajets, les dates et les véhicules souhaités sans engagement automatique."
+        },
+        {
+          "title": "Recevoir une proposition",
+          "text": "LEONARDCARS vérifie les possibilités et transmet un devis à valider."
+        }
+      ],
+      "ctaTitle": "Préparons votre demande professionnelle",
+      "ctaText": "Les tarifs et modalités sont détaillés dans un devis personnalisé avant votre accord."
+    },
+    "longTerm": {
+      "eyebrow": "Besoin prolongé",
+      "title": "Location de voiture longue durée",
+      "description": "Préparez une demande adaptée à une période plus longue, avec des conditions vérifiées.",
+      "imageAlt": "Véhicule devant un aéroport au crépuscule",
+      "introEyebrow": "Une demande sur mesure",
+      "introTitle": "Clarifiez votre durée et vos usages",
+      "introText": "La formule dépend du véhicule, de la période et des conditions qui seront communiquées.",
+      "points": [
+        "Durée définie avec votre demande",
+        "Véhicule choisi selon disponibilité",
+        "Conditions transmises avant validation"
+      ],
+      "sections": [
+        {
+          "title": "Indiquer la période",
+          "text": "Renseignez vos dates et les principaux trajets prévus."
+        },
+        {
+          "title": "Étudier la solution",
+          "text": "L’équipe vérifie la disponibilité et prépare une réponse personnalisée."
+        }
+      ],
+      "ctaTitle": "Besoin d’un véhicule plus longtemps ?",
+      "ctaText": "Envoyez les informations utiles pour recevoir une proposition vérifiée."
+    },
+    "airportDelivery": {
+      "eyebrow": "À votre arrivée",
+      "title": "Livraison de voiture dans les aéroports",
+      "description": "Un point de rencontre organisé après confirmation de votre demande.",
+      "imageAlt": "Voyageur et véhicule devant un aéroport",
+      "introEyebrow": "Sans promesse de comptoir",
+      "introTitle": "Une livraison clairement organisée",
+      "introText": "LEONARDCARS coordonne la livraison ou la récupération sans revendiquer d’agence physique dans le terminal.",
+      "points": [
+        "Aéroport sélectionné dans le formulaire",
+        "Point de rencontre transmis après confirmation",
+        "Retard de vol à signaler rapidement"
+      ],
+      "sections": [
+        {
+          "title": "Avant le voyage",
+          "text": "Envoyez vos dates, heures et numéro de vol facultatif."
+        },
+        {
+          "title": "Après confirmation",
+          "text": "Vous recevez les modalités et le point de rencontre adaptés."
+        }
+      ],
+      "ctaTitle": "Organisez votre arrivée",
+      "ctaText": "Préparez votre demande sans attendre une confirmation automatique."
+    },
+    "howItWorks": {
+      "eyebrow": "Un parcours simple",
+      "title": "Comment fonctionne une demande LEONARDCARS ?",
+      "description": "De vos dates à la récupération, chaque étape reste claire.",
+      "imageAlt": "Véhicule de location à l’aéroport",
+      "introEyebrow": "Cinq étapes",
+      "introTitle": "Une confirmation après vérification",
+      "introText": "Le formulaire recueille votre besoin, puis l’équipe vérifie les informations avant réponse.",
+      "points": [
+        "Choisir l’aéroport et les dates",
+        "Sélectionner un véhicule",
+        "Recevoir une réponse par email ou WhatsApp"
+      ],
+      "sections": [
+        {
+          "title": "Envoyer la demande",
+          "text": "Renseignez uniquement les informations utiles au trajet."
+        },
+        {
+          "title": "Attendre la confirmation finale",
+          "text": "La référence de demande ne constitue pas une réservation définitive."
+        }
+      ],
+      "ctaTitle": "Commencer votre demande",
+      "ctaText": "Le formulaire vous guide étape par étape."
+    },
+    "about": {
+      "eyebrow": "À propos",
+      "title": "LEONARDCARS, une location pensée autour de votre arrivée",
+      "description": "Un service moderne pour touristes, résidents et professionnels au Maroc.",
+      "imageAlt": "Représentant LEONARDCARS près d’un véhicule",
+      "introEyebrow": "Notre positionnement",
+      "introTitle": "Clarté, simplicité et accueil professionnel",
+      "introText": "LEONARDCARS propose des locations courtes et longues durées depuis Casablanca, avec des demandes de livraison et de récupération dans six aéroports marocains.",
+      "points": [
+        "Informations transparentes",
+        "Parcours disponible en trois langues",
+        "Confirmation humaine après vérification"
+      ],
+      "sections": [
+        {
+          "title": "Une expérience claire",
+          "text": "Le site distingue toujours la demande initiale de la confirmation finale."
+        },
+        {
+          "title": "Une agence basée à Casablanca",
+          "text": "L’adresse professionnelle publiée se situe à la Galerie Familia, à l’angle des rues Oussama Bnou Zaid et Ahmed Joumari, à Casablanca."
+        }
+      ],
+      "ctaTitle": "Préparez votre prochain trajet",
+      "ctaText": "Indiquez vos dates et l’aéroport souhaité."
+    },
+    "terms": {
+      "eyebrow": "Informations contractuelles",
+      "title": "Conditions de location",
+      "description": "Les points essentiels à lire dans la proposition et le contrat avant toute location.",
+      "imageAlt": "Véhicule LEONARDCARS à l’aéroport",
+      "introEyebrow": "Avant de louer",
+      "introTitle": "Des conditions écrites avant votre accord",
+      "introText": "Le tarif et les modalités propres au véhicule sont communiqués dans une proposition à lire et à accepter avant la location.",
+      "points": [
+        "Permis B valide requis pour conduire",
+        "Tarif, caution et assurance indiqués par écrit",
+        "État du véhicule et modalités de retour documentés"
+      ],
+      "sections": [
+        {
+          "title": "Conducteur et documents",
+          "text": "La NARSA fixe à 18 ans l’âge légal d’obtention du permis B. Une location peut prévoir un âge supérieur ou une ancienneté de permis, qui doivent alors apparaître dans la proposition."
+        },
+        {
+          "title": "Prix, caution et assurance",
+          "text": "Avant votre accord, vérifiez le prix total, le paiement, la caution éventuelle, l’assurance, la franchise, le kilométrage et les options incluses."
+        },
+        {
+          "title": "Prise en charge et retour",
+          "text": "Le contrat ou la proposition précise le lieu, les horaires, l’état du véhicule, le niveau de carburant et la procédure applicable en cas de retard ou d’incident."
+        }
+      ],
+      "ctaTitle": "Une question sur les conditions ?",
+      "ctaText": "Envoyez vos dates et le véhicule souhaité pour recevoir les modalités applicables."
+    },
+    "privacy": {
+      "eyebrow": "Données personnelles",
+      "title": "Politique de confidentialité",
+      "description": "Comment les informations envoyées dans les formulaires sont utilisées et quels sont vos droits.",
+      "imageAlt": "Service professionnel LEONARDCARS",
+      "introEyebrow": "Collecte limitée",
+      "introTitle": "Uniquement les données utiles à votre demande",
+      "introText": "LEONARDCARS collecte les informations que vous saisissez pour étudier votre demande, vous répondre et préparer les modalités de location.",
+      "points": [
+        "Données de trajet et de contact",
+        "Utilisation limitée au traitement de la demande",
+        "Droits garantis par la loi marocaine 09-08"
+      ],
+      "sections": [
+        {
+          "title": "Données collectées",
+          "text": "Les formulaires peuvent recueillir votre nom, email, téléphone, pays, entreprise, message, dates, horaires, aéroports, véhicule souhaité et numéro de vol facultatif."
+        },
+        {
+          "title": "Finalité et destinataires",
+          "text": "Ces données servent à étudier la demande et à vous répondre. Elles sont transmises à LEONARDCARS par WhatsApp lorsque vous choisissez d’envoyer le message prérempli."
+        },
+        {
+          "title": "Conservation et droits",
+          "text": "Les données doivent être conservées uniquement pendant la durée nécessaire au traitement. La loi 09-08 vous permet de demander l’accès, la rectification ou l’opposition en contactant LEONARDCARS."
+        }
+      ],
+      "ctaTitle": "Besoin d’une précision ?",
+      "ctaText": "Appelez LEONARDCARS au +212 664 85 58 20 pour toute question relative à vos données."
+    }
+  },
+  "Metadata": {
+    "home": {
+      "title": "Location de voiture dans les aéroports du Maroc | LEONARDCARS",
+      "description": "Demandez une location avec livraison ou récupération à Casablanca, Marrakech, Agadir, Tanger, Rabat ou Fès."
+    },
+    "fleet": {
+      "title": "Voitures disponibles sur demande | LEONARDCARS",
+      "description": "Découvrez les véhicules LEONARDCARS et demandez la confirmation du tarif, des caractéristiques et de la disponibilité."
+    },
+    "airports": {
+      "title": "Location de voiture dans les aéroports | LEONARDCARS",
+      "description": "Préparez une livraison ou récupération de véhicule dans six aéroports marocains présentés par LEONARDCARS."
+    },
+    "services": {
+      "title": "Services de location de voiture | LEONARDCARS",
+      "description": "Découvrez la livraison aéroport, les solutions entreprises et la location longue durée sur demande."
+    },
+    "business": {
+      "title": "Location de voiture pour entreprises | LEONARDCARS",
+      "description": "Envoyez une demande professionnelle et recevez un devis personnalisé après étude."
+    },
+    "longTerm": {
+      "title": "Location de voiture longue durée | LEONARDCARS",
+      "description": "Préparez une demande de location prolongée avec des conditions confirmées individuellement."
+    },
+    "airportDelivery": {
+      "title": "Livraison de voiture à l’aéroport | LEONARDCARS",
+      "description": "Organisez une livraison ou récupération de véhicule avec point de rencontre confirmé."
+    },
+    "howItWorks": {
+      "title": "Comment fonctionne LEONARDCARS ?",
+      "description": "Découvrez les étapes d’une demande de location jusqu’à la confirmation finale."
+    },
+    "about": {
+      "title": "À propos de LEONARDCARS",
+      "description": "Découvrez le positionnement et les engagements du service de location LEONARDCARS."
+    },
+    "faq": {
+      "title": "Questions fréquentes | LEONARDCARS",
+      "description": "Documents, aéroports, retards de vol et confirmation : consultez les réponses utiles."
+    },
+    "contact": {
+      "title": "Contacter LEONARDCARS",
+      "description": "Envoyez une question ou une demande de contact à LEONARDCARS."
+    },
+    "reservation": {
+      "title": "Demande de réservation | LEONARDCARS",
+      "description": "Envoyez vos dates, votre aéroport et votre véhicule souhaité pour vérification."
+    },
+    "guides": {
+      "title": "Guides de location de voiture au Maroc | LEONARDCARS",
+      "description": "Préparez vos documents, votre arrivée à l’aéroport et votre choix de véhicule."
+    },
+    "terms": {
+      "title": "Conditions de location | LEONARDCARS",
+      "description": "Consultez les points essentiels à vérifier dans votre proposition et votre contrat de location."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité | LEONARDCARS",
+      "description": "Consultez les principes de collecte des données liées aux demandes LEONARDCARS."
+    },
+    "vehicle": {
+      "title": "{vehicle} — demande de location | LEONARDCARS",
+      "description": "Découvrez {vehicle} et envoyez une demande pour confirmer tarif, caractéristiques et disponibilité."
+    },
+    "airport": {
+      "title": "Location de voiture — {airport} | LEONARDCARS",
+      "description": "Envoyez une demande de livraison ou récupération de véhicule pour {airport}."
+    }
+  },
+  "NotFound": {
+    "title": "Cette route ne mène nulle part",
+    "description": "La page demandée est introuvable ou n’est plus disponible.",
+    "home": "Retour à l’accueil"
+  }
+}

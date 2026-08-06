@@ -1,0 +1,826 @@
+{
+  "Navigation": {
+    "languages": "Languages",
+    "languageNames": {
+      "fr": "French",
+      "en": "English",
+      "ar": "Arabic"
+    },
+    "homeAria": "LEONARDCARS home",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "home": "Home",
+    "vehicles": "Our cars",
+    "airports": "Airports",
+    "services": "Services",
+    "about": "About",
+    "faq": "FAQ",
+    "guides": "Guides",
+    "contact": "Contact",
+    "whatsapp": "Contact LEONARDCARS on WhatsApp",
+    "phone": "Call LEONARDCARS",
+    "bookNow": "Book now",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Footer": {
+    "description": "Car rental with delivery and collection at airports in Morocco. Send a request and wait for our team’s reply after review.",
+    "navigation": "Navigation",
+    "services": "Services",
+    "airports": "Airports",
+    "rights": "All rights reserved.",
+    "terms": "Rental terms",
+    "privacy": "Privacy policy"
+  },
+  "Common": {
+    "home": "Home",
+    "sendRequest": "Send a request",
+    "yes": "Yes",
+    "no": "No",
+    "loading": "Loading…",
+    "skipToContent": "Skip to content"
+  },
+  "BookingSearch": {
+    "pickupAirport": "Pick-up airport",
+    "selectAirport": "Choose an airport",
+    "pickupDate": "Pick-up date",
+    "pickupTime": "Time",
+    "returnDate": "Return date",
+    "returnTime": "Return time",
+    "search": "Send via WhatsApp",
+    "differentReturn": "Return at another airport",
+    "moreOptions": "More options",
+    "returnAirport": "Return airport",
+    "vehicleCategory": "Vehicle category",
+    "optional": "Optional",
+    "categories": {
+      "economy": "Economy",
+      "city": "City car",
+      "automatic": "Automatic",
+      "suv": "SUV and 4x4"
+    },
+    "errors": {
+      "requiredAirport": "Choose the pick-up airport.",
+      "requiredDates": "Enter the pick-up and return dates.",
+      "returnAfterPickup": "The return date must be after the pick-up date."
+    }
+  },
+  "Vehicles": {
+    "seats": "{count} seats",
+    "doors": "{count} doors",
+    "luggage": "{count} bags",
+    "transmission": {
+      "manual": "Manual",
+      "automatic": "Automatic"
+    },
+    "fuel": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "electric": "Electric"
+    },
+    "specification": "Specification",
+    "airConditioning": "Air conditioning",
+    "withoutAirConditioning": "Without air conditioning",
+    "priceOnRequest": "Price on request",
+    "pricePerDay": "{price} {currency} / day",
+    "details": "View details",
+    "book": "Book",
+    "imageAlt": "View of the {vehicle}"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Your arrival is our starting point",
+      "title": "Car rental at airports across Morocco",
+      "subtitle": "Your car is ready when you arrive.",
+      "description": "Request your vehicle in a few minutes and collect it at the airport. A fast, transparent service for individuals, travellers and businesses.",
+      "viewVehicles": "View our fleet",
+      "whatsapp": "Contact us",
+      "imageAlt": "LEONARDCARS vehicle outside an airport in Morocco"
+    },
+    "trust": {
+      "label": "LEONARDCARS commitments",
+      "airport": {
+        "title": "Airport delivery",
+        "description": "Casablanca, Marrakech, Agadir, Tangier, Rabat and Fez"
+      },
+      "whatsapp": {
+        "title": "Fast assistance",
+        "description": "A reply after your request is reviewed"
+      },
+      "transparent": {
+        "title": "Transparent pricing",
+        "description": "Amount shared before approval"
+      },
+      "fleet": {
+        "title": "Checked fleet",
+        "description": "Details confirmed with your request"
+      }
+    },
+    "vehicles": {
+      "eyebrow": "The fleet",
+      "title": "Choose the right car for your journey",
+      "description": "Explore seven Citroën, Renault, Hyundai, Peugeot and SEAT models, then request the price and availability for your dates.",
+      "viewAll": "View the full fleet"
+    },
+    "categories": {
+      "eyebrow": "For every journey",
+      "title": "Our vehicle categories",
+      "description": "Choose a city car, saloon, SUV or automatic model according to your route and passenger count.",
+      "economy": "Economy",
+      "economyDescription": "Keep your budget under control",
+      "city": "City car",
+      "cityDescription": "Agile for urban journeys",
+      "automatic": "Automatic",
+      "automaticDescription": "Simple, smooth driving",
+      "suv": "SUV and 4x4",
+      "suvDescription": "Space and versatility",
+      "family": "Family",
+      "familyDescription": "Travel together comfortably",
+      "premium": "Premium",
+      "premiumDescription": "For a more exclusive request",
+      "explore": "Explore",
+      "imageAlt": "{category} vehicle category"
+    },
+    "airports": {
+      "eyebrow": "Upon arrival",
+      "title": "Your car when you arrive",
+      "description": "Prepare delivery or collection at Casablanca Mohammed V, Marrakech Menara, Agadir Al Massira, Tangier Ibn Battouta, Rabat-Salé or Fez-Saïs.",
+      "delivery": "Delivery and collection available",
+      "viewAll": "View all airports"
+    },
+    "steps": {
+      "eyebrow": "A clear journey",
+      "title": "A simple request, from start to finish",
+      "description": "Every request is checked before final confirmation.",
+      "choose": "Choose your airport and dates",
+      "vehicle": "Select your vehicle",
+      "send": "Send your request",
+      "confirm": "Receive a reply after review",
+      "pickup": "Collect your car upon arrival"
+    },
+    "featured": {
+      "eyebrow": "Featured vehicle",
+      "description": "A five-seat, four-door saloon suited to urban, business and intercity journeys.",
+      "requestChecked": "Availability checked after request",
+      "priceOnRequest": "Price on request",
+      "book": "Send a request",
+      "imageAlt": "{vehicle} presented by LEONARDCARS"
+    },
+    "why": {
+      "eyebrow": "A reassuring experience",
+      "title": "Why choose LEONARDCARS?",
+      "description": "A rental service organised around your arrival, with clear information and human support.",
+      "imageAlt": "LEONARDCARS representative welcoming a customer beside a vehicle",
+      "airports": {
+        "title": "Airport delivery",
+        "description": "A meeting point is shared after confirmation."
+      },
+      "flexible": {
+        "title": "Flexible pick-up and return",
+        "description": "You can request a return at another airport."
+      },
+      "languages": {
+        "title": "Multilingual assistance",
+        "description": "The journey is available in French, English and Arabic."
+      },
+      "transparent": {
+        "title": "Transparent conditions",
+        "description": "Applicable details are shared before approval."
+      },
+      "maintained": {
+        "title": "Checked vehicles",
+        "description": "Vehicle details are reviewed with the request."
+      },
+      "audiences": {
+        "title": "For individuals and companies",
+        "description": "Requests for tourists, residents and businesses."
+      }
+    },
+    "verifiedInformation": {
+      "eyebrow": "Official information",
+      "title": "What to know before you drive",
+      "description": "Guidance checked against Moroccan public bodies, with direct links to the sources.",
+      "source": "View the official source",
+      "items": {
+        "documents": {
+          "title": "Documents required on the road",
+          "description": "NARSA lists a valid licence, insurance certificate, vehicle registration and a current roadworthiness inspection."
+        },
+        "airports": {
+          "title": "Airports identified by ONDA",
+          "description": "ONDA publishes the official names of the six airports shown on this website, from Casablanca Mohammed V to Fez-Saïs."
+        },
+        "privacy": {
+          "title": "Protection of your data",
+          "description": "Moroccan Law 09-08 provides rights of access, correction and objection regarding your personal data."
+        }
+      }
+    },
+    "business": {
+      "eyebrow": "Business solutions",
+      "title": "Flexible solutions for professionals",
+      "description": "Prepare a request for your business travel and receive a tailored quote.",
+      "duration": "Short or long-term rental",
+      "airport": "Airport delivery",
+      "vehicles": "Choice of several vehicles",
+      "communication": "Simplified communication",
+      "quote": "Request a quote",
+      "imageAlt": "Professional LEONARDCARS service beside a vehicle"
+    },
+    "finalCta": {
+      "eyebrow": "Ready for the road?",
+      "title": "Your car is ready for your next journey",
+      "description": "Send your request in a few minutes. Availability and final terms will be confirmed quickly.",
+      "book": "Make a request",
+      "whatsapp": "Contact us"
+    }
+  },
+  "Fleet": {
+    "eyebrow": "Our vehicles",
+    "title": "Find the right vehicle for your stay in Morocco",
+    "description": "Compare seven available models and request the price and availability for your dates.",
+    "imageAlt": "Vehicle outside an airport at dusk",
+    "results": "{count, plural, one {# vehicle} other {# vehicles}}",
+    "availabilityNote": "Availability is confirmed after receiving your request.",
+    "searchSummary": {
+      "title": "Your search",
+      "airport": "Pick-up: {airport}",
+      "dates": "From {pickup} to {return}"
+    },
+    "empty": {
+      "title": "No vehicle matches",
+      "description": "Change your filters or contact us for a tailored request."
+    },
+    "filters": {
+      "title": "Filter the fleet",
+      "search": "Search",
+      "searchPlaceholder": "Brand or model",
+      "category": "Category",
+      "transmission": "Transmission",
+      "sort": "Sort by",
+      "all": "All",
+      "automatic": "Automatic",
+      "manual": "Manual",
+      "name": "Name",
+      "brand": "Brand",
+      "apply": "Apply filters"
+    }
+  },
+  "VehicleDetail": {
+    "eyebrow": "Vehicle details",
+    "description": "Review the supplied visual and send a request to check the final information.",
+    "fleet": "Our cars",
+    "requestDescription": "Price, specifications and availability are confirmed individually.",
+    "availabilityChecked": "No automatic availability is claimed.",
+    "transmission": "Transmission",
+    "fuel": "Fuel",
+    "seats": "Seats",
+    "luggage": "Luggage",
+    "doors": "Doors",
+    "airConditioning": "Air conditioning",
+    "specifications": "Specifications",
+    "about": "About {vehicle}",
+    "genericDescription": "This page shows the general specifications verified for {vehicle}. The exact engine, trim and equipment of the proposed car are still confirmed with your request.",
+    "detailsPending": "Terms, equipment, deposit, insurance and mileage will be shared after the request is reviewed.",
+    "similar": "Other vehicles to explore"
+  },
+  "Airports": {
+    "eyebrow": "Airport delivery",
+    "title": "Car rental at airports across Morocco",
+    "description": "Request a delivery or collection and receive the meeting-point details after confirmation.",
+    "imageAlt": "LEONARDCARS vehicle outside Marrakech Menara airport",
+    "serviceEyebrow": "An organised welcome",
+    "serviceTitle": "Your vehicle in the right place at the right time",
+    "serviceDescription": "LEONARDCARS organises delivery and collection according to the selected airport. The precise meeting point is shared after approval.",
+    "serviceImageAlt": "Traveller arriving near a vehicle at the airport",
+    "delivery": "Delivery and collection available",
+    "noDeskClaim": "This is an organised delivery or collection service. It does not mean that LEONARDCARS operates a desk or physical branch inside the airport."
+  },
+  "AirportDetail": {
+    "airports": "Airports",
+    "title": "Car rental at {airport}",
+    "description": "Prepare your vehicle request with delivery or collection at {airport}.",
+    "imageAlt": "Vehicle service at {airport}",
+    "deliveryEyebrow": "Delivery and collection",
+    "deliveryTitle": "A simpler arrival in {city}",
+    "deliveryDescription": "Choose your dates and vehicle. Once checked, LEONARDCARS sends the arrangements for {airport}.",
+    "meetingDetails": "Meeting-point details are sent after the request is confirmed.",
+    "serviceImageAlt": "Car rental service in {city}",
+    "steps": {
+      "request": "Send your dates and preferred vehicle",
+      "confirmation": "Receive final confirmation and arrangements",
+      "meeting": "Meet the representative at the shared point"
+    },
+    "searchTitle": "Prepare your request",
+    "searchDescription": "Enter your arrival details to browse the fleet.",
+    "vehiclesTitle": "Vehicles to explore",
+    "vehiclesDescription": "Availability is checked after your request is sent.",
+    "otherAirports": "Other served airports"
+  },
+  "Services": {
+    "eyebrow": "Useful solutions",
+    "title": "Our car rental services",
+    "description": "Services for airport arrivals, businesses and longer rental needs.",
+    "imageAlt": "LEONARDCARS service representative",
+    "discover": "Discover the service",
+    "airport": {
+      "title": "Airport delivery",
+      "description": "Arrange delivery and collection around your arrival.",
+      "imageAlt": "Vehicle delivery at an airport"
+    },
+    "business": {
+      "title": "Business solutions",
+      "description": "Bring your needs together and receive a tailored quote."
+    },
+    "longTerm": {
+      "title": "Long-term rental",
+      "description": "Request a vehicle for a longer period and receive a tailored written proposal."
+    }
+  },
+  "Guides": {
+    "eyebrow": "Travel advice",
+    "title": "Prepare your rental in Morocco",
+    "description": "Clear answers to organise your request before arrival.",
+    "heroImageAlt": "Vehicle at an airport at dusk",
+    "viewAll": "View all guides",
+    "read": "Read the guide",
+    "documents": {
+      "title": "Which documents do you need to rent a car in Morocco?",
+      "excerpt": "Licence, identity and vehicle documents to know before taking the road.",
+      "imageAlt": "Documents prepared for a car rental"
+    },
+    "casablancaAirport": {
+      "title": "How do you collect a car at Casablanca airport?",
+      "excerpt": "The general delivery process with a confirmed meeting point.",
+      "imageAlt": "Vehicle and traveller outside an airport"
+    },
+    "transmission": {
+      "title": "Automatic or manual: which car should you choose in Morocco?",
+      "excerpt": "Simple criteria based on your journey and driving habits.",
+      "imageAlt": "Automatic vehicle shown from the front side"
+    },
+    "needVehicle": "Need a vehicle?",
+    "needVehicleDescription": "Send your dates and airport to receive a checked proposal."
+  },
+  "GuideArticles": {
+    "documents": {
+      "lead": "Preparing your documents in advance helps with both the rental request and roadside checks.",
+      "sections": [
+        {
+          "title": "Documents to prepare",
+          "paragraphs": [
+            "Prepare a valid identity document and a current driving licence for the vehicle category.",
+            "NARSA also states that the vehicle must carry its insurance certificate, registration document and current roadworthiness inspection."
+          ]
+        },
+        {
+          "title": "Before signing the agreement",
+          "paragraphs": [
+            "Read the terms for your profile, including any rental age, deposit, insurance, mileage and payment methods.",
+            "Only treat the request as final once LEONARDCARS has sent explicit confirmation."
+          ]
+        }
+      ],
+      "notice": "This page does not replace the rental terms confirmed with your request."
+    },
+    "casablancaAirport": {
+      "lead": "Airport collection uses a meeting point shared after confirmation, not a claimed physical desk.",
+      "sections": [
+        {
+          "title": "Before arrival",
+          "paragraphs": [
+            "Share the airport, dates, arrival time and flight number when available.",
+            "Once availability is checked, you receive the arrangements and meeting point."
+          ]
+        },
+        {
+          "title": "If your flight changes",
+          "paragraphs": [
+            "Tell LEONARDCARS as soon as possible when your schedule changes.",
+            "The team will provide the next steps based on the confirmed situation."
+          ]
+        }
+      ],
+      "notice": "LEONARDCARS describes this as organised delivery or collection and does not claim an airport desk."
+    },
+    "transmission": {
+      "lead": "The right choice depends on your habits, planned journey and the vehicle actually available.",
+      "sections": [
+        {
+          "title": "Choosing an automatic",
+          "paragraphs": [
+            "An automatic transmission can make city driving and frequent stops easier.",
+            "Always verify that the proposed vehicle matches the requested transmission."
+          ]
+        },
+        {
+          "title": "Choosing a manual",
+          "paragraphs": [
+            "A manual may suit drivers who are comfortable changing gears and want direct control.",
+            "Check the transmission stated in the proposal before departure."
+          ]
+        }
+      ],
+      "notice": "State your preference in the form: the written proposal will identify the transmission of the available vehicle."
+    }
+  },
+  "Faq": {
+    "eyebrow": "Frequently asked questions",
+    "title": "What to know before your request",
+    "description": "Useful answers based on Moroccan public sources and the actual request process.",
+    "imageAlt": "Airport at dusk",
+    "viewAll": "View all questions",
+    "documents": {
+      "question": "Which documents are required?",
+      "answer": "Prepare a valid identity document and current driving licence. On the road, NARSA also requires the vehicle to have its insurance, registration and a current roadworthiness inspection."
+    },
+    "minimumAge": {
+      "question": "What is the minimum age?",
+      "answer": "In Morocco, the legal age for a category B driving licence is 18 according to NARSA. Rental terms may require a higher age or longer licence history, which will be stated in the proposal before acceptance."
+    },
+    "deposit": {
+      "question": "Is a deposit required?",
+      "answer": "If a deposit applies, its amount, payment method and return conditions will appear in the proposal or agreement before you accept it."
+    },
+    "airportPickup": {
+      "question": "Can I collect the car at the airport?",
+      "answer": "A request can be prepared for Casablanca Mohammed V, Marrakech Menara, Agadir Al Massira, Tangier Ibn Battouta, Rabat-Salé or Fez-Saïs. The meeting point is shared after confirmation."
+    },
+    "flightDelay": {
+      "question": "What happens if my flight is delayed?",
+      "answer": "Tell LEONARDCARS as soon as possible. The next steps are adjusted to the schedule you provide."
+    },
+    "confirmation": {
+      "question": "How is a request confirmed?",
+      "answer": "Send the form, then wait for an explicit reply from the team after availability is checked."
+    },
+    "differentReturn": {
+      "question": "Can I return the vehicle at another airport?",
+      "answer": "You can add this to the form. Feasibility and any conditions are checked with your request."
+    },
+    "requestProcess": {
+      "question": "Does a reference mean the booking is confirmed?",
+      "answer": "No. The reference only identifies your request. The booking is final only after explicit confirmation."
+    },
+    "whatsapp": {
+      "question": "How does WhatsApp confirmation work?",
+      "answer": "When WhatsApp is available, it opens a pre-filled request summary. Sending it does not automatically reserve a vehicle: the team then confirms availability and arrangements."
+    }
+  },
+  "Reservation": {
+    "eyebrow": "Rental request",
+    "title": "Prepare your rental in a few steps",
+    "description": "Share the useful information. Our team checks availability and sends final confirmation.",
+    "imageAlt": "Rental vehicle at an airport",
+    "noticeTitle": "A request, not automatic confirmation",
+    "noticeDescription": "Sending the form does not automatically hold a vehicle. You receive a response after review.",
+    "steps": {
+      "trip": "Your journey",
+      "vehicle": "Your vehicle",
+      "customer": "Your details",
+      "consent": "Your consent"
+    },
+    "fields": {
+      "pickupAirport": "Pick-up airport",
+      "returnAirport": "Return airport",
+      "pickupDate": "Pick-up date",
+      "pickupTime": "Pick-up time",
+      "returnDate": "Return date",
+      "returnTime": "Return time",
+      "flightNumber": "Flight number",
+      "vehicle": "Preferred vehicle",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone with country code",
+      "country": "Country",
+      "company": "Company",
+      "message": "Message",
+      "dates": "Dates"
+    },
+    "placeholders": {
+      "airport": "Choose an airport",
+      "sameAirport": "Same as pick-up",
+      "vehicle": "Choose a vehicle",
+      "optional": "Optional"
+    },
+    "consent": {
+      "terms": "I agree to receive the applicable terms for approval.",
+      "privacy": "I have read the privacy policy.",
+      "contact": "I authorise LEONARDCARS to contact me about this request."
+    },
+    "errors": {
+      "required": "This field is required.",
+      "name": "Enter a valid name.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "messageLength": "The message is too long.",
+      "pickupNotPast": "The pick-up date cannot be in the past.",
+      "terms": "Your agreement is required.",
+      "privacy": "Please accept the privacy policy.",
+      "contact": "Your contact authorisation is required.",
+      "returnAfterPickup": "Return must be after pick-up."
+    },
+    "priceOnRequest": "Price on request",
+    "submit": "Continue on WhatsApp",
+    "notFinalConfirmation": "WhatsApp opens with all information pre-filled. Press Send to share the request. The booking still requires explicit confirmation."
+  },
+  "Contact": {
+    "eyebrow": "Contact us",
+    "title": "Let’s discuss your next rental",
+    "description": "Call LEONARDCARS or send the details of your next rental.",
+    "imageAlt": "LEONARDCARS representative beside a vehicle",
+    "directEyebrow": "Public contact details",
+    "directTitle": "A clear, human response",
+    "directDescription": "Find LEONARDCARS’ published Casablanca address and telephone number.",
+    "phone": "Telephone",
+    "address": "Address",
+    "email": "Email",
+    "openWhatsApp": "Open the conversation",
+    "publicSource": "Contact details checked in a public business directory on {date}",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Optional phone",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Continue on WhatsApp",
+      "errors": {
+        "required": "This field is required.",
+        "email": "Invalid email address.",
+        "message": "Write at least a few words.",
+        "tooLong": "The text you entered is too long."
+      },
+      "status": {
+        "success": "WhatsApp opened with your message. Press Send to share it."
+      }
+    }
+  },
+  "Pages": {
+    "business": {
+      "eyebrow": "Professional services",
+      "title": "Car rental for businesses",
+      "description": "A central request for business travel in Morocco.",
+      "imageAlt": "LEONARDCARS service for professionals",
+      "introEyebrow": "An adaptable service",
+      "introTitle": "Solutions prepared around your needs",
+      "introText": "Share the duration, airports and number of vehicles to receive a tailored quote.",
+      "points": [
+        "Short or long-term rental",
+        "Delivery in Casablanca, Marrakech, Agadir, Tangier, Rabat and Fez",
+        "Simplified communication"
+      ],
+      "sections": [
+        {
+          "title": "Define the need",
+          "text": "Specify journeys, dates and preferred vehicles without automatic commitment."
+        },
+        {
+          "title": "Receive a proposal",
+          "text": "LEONARDCARS checks the options and sends a quote for approval."
+        }
+      ],
+      "ctaTitle": "Let’s prepare your business request",
+      "ctaText": "Prices and arrangements are detailed in a tailored quote before you agree."
+    },
+    "longTerm": {
+      "eyebrow": "A longer need",
+      "title": "Long-term car rental",
+      "description": "Prepare a request for a longer period with checked conditions.",
+      "imageAlt": "Vehicle outside an airport at dusk",
+      "introEyebrow": "A tailored request",
+      "introTitle": "Clarify your duration and use",
+      "introText": "The proposal depends on the vehicle, period and terms shared with you.",
+      "points": [
+        "Duration defined in your request",
+        "Vehicle based on availability",
+        "Terms shared before approval"
+      ],
+      "sections": [
+        {
+          "title": "State the period",
+          "text": "Enter your dates and main planned journeys."
+        },
+        {
+          "title": "Review the solution",
+          "text": "The team checks availability and prepares a tailored response."
+        }
+      ],
+      "ctaTitle": "Need a vehicle for longer?",
+      "ctaText": "Send the useful details to receive a checked proposal."
+    },
+    "airportDelivery": {
+      "eyebrow": "Upon arrival",
+      "title": "Car delivery at airports",
+      "description": "An organised meeting point after your request is confirmed.",
+      "imageAlt": "Traveller and vehicle outside an airport",
+      "introEyebrow": "No desk claim",
+      "introTitle": "Clearly organised delivery",
+      "introText": "LEONARDCARS coordinates delivery or collection without claiming a physical terminal branch.",
+      "points": [
+        "Airport chosen in the form",
+        "Meeting point shared after confirmation",
+        "Flight delay reported quickly"
+      ],
+      "sections": [
+        {
+          "title": "Before travel",
+          "text": "Send your dates, times and optional flight number."
+        },
+        {
+          "title": "After confirmation",
+          "text": "You receive the arrangements and meeting point."
+        }
+      ],
+      "ctaTitle": "Organise your arrival",
+      "ctaText": "Prepare your request without expecting automatic confirmation."
+    },
+    "howItWorks": {
+      "eyebrow": "A simple process",
+      "title": "How does a LEONARDCARS request work?",
+      "description": "Every step is clear, from your dates to collection.",
+      "imageAlt": "Rental vehicle at an airport",
+      "introEyebrow": "Five steps",
+      "introTitle": "Confirmation after review",
+      "introText": "The form collects your needs, then the team checks them before responding.",
+      "points": [
+        "Choose airport and dates",
+        "Select a vehicle",
+        "Receive a reply by email or WhatsApp"
+      ],
+      "sections": [
+        {
+          "title": "Send the request",
+          "text": "Enter only the information useful for your journey."
+        },
+        {
+          "title": "Wait for final confirmation",
+          "text": "A request reference is not a final booking."
+        }
+      ],
+      "ctaTitle": "Start your request",
+      "ctaText": "The form guides you through each step."
+    },
+    "about": {
+      "eyebrow": "About",
+      "title": "LEONARDCARS, rental organised around your arrival",
+      "description": "A modern service for tourists, residents and businesses in Morocco.",
+      "imageAlt": "LEONARDCARS representative beside a vehicle",
+      "introEyebrow": "Our positioning",
+      "introTitle": "Clarity, simplicity and professional service",
+      "introText": "LEONARDCARS offers short- and long-term rentals from Casablanca, with delivery and collection requests at six Moroccan airports.",
+      "points": [
+        "Transparent information",
+        "Journey available in three languages",
+        "Human confirmation after review"
+      ],
+      "sections": [
+        {
+          "title": "A clear experience",
+          "text": "The site always distinguishes the initial request from final confirmation."
+        },
+        {
+          "title": "A Casablanca-based agency",
+          "text": "The published business address is at Galerie Familia, on the corner of Oussama Bnou Zaid and Ahmed Joumari streets in Casablanca."
+        }
+      ],
+      "ctaTitle": "Prepare your next journey",
+      "ctaText": "Enter your dates and preferred airport."
+    },
+    "terms": {
+      "eyebrow": "Contract information",
+      "title": "Rental terms",
+      "description": "The key points to read in the proposal and agreement before any rental.",
+      "imageAlt": "LEONARDCARS vehicle at an airport",
+      "introEyebrow": "Before renting",
+      "introTitle": "Written terms before you agree",
+      "introText": "The price and vehicle-specific arrangements are provided in a proposal that you can read and accept before rental.",
+      "points": [
+        "A valid category B licence is required to drive",
+        "Price, deposit and insurance stated in writing",
+        "Vehicle condition and return arrangements documented"
+      ],
+      "sections": [
+        {
+          "title": "Driver and documents",
+          "text": "NARSA sets 18 as the legal age for obtaining a category B licence. A rental may require a higher age or longer licence history, which must then appear in the proposal."
+        },
+        {
+          "title": "Price, deposit and insurance",
+          "text": "Before agreeing, check the total price, payment, any deposit, insurance, excess, mileage and included options."
+        },
+        {
+          "title": "Pick-up and return",
+          "text": "The proposal or agreement states the place, times, vehicle condition, fuel level and procedure for delays or incidents."
+        }
+      ],
+      "ctaTitle": "A question about the terms?",
+      "ctaText": "Send your dates and preferred vehicle to receive the applicable arrangements."
+    },
+    "privacy": {
+      "eyebrow": "Personal data",
+      "title": "Privacy policy",
+      "description": "How information entered in the forms is used and what rights you have.",
+      "imageAlt": "Professional LEONARDCARS service",
+      "introEyebrow": "Limited collection",
+      "introTitle": "Only data useful to your request",
+      "introText": "LEONARDCARS collects the information you enter to review your request, reply to you and prepare the rental arrangements.",
+      "points": [
+        "Journey and contact data",
+        "Use limited to processing the request",
+        "Rights provided by Moroccan Law 09-08"
+      ],
+      "sections": [
+        {
+          "title": "Data collected",
+          "text": "Forms may collect your name, email, telephone, country, company, message, dates, times, airports, preferred vehicle and optional flight number."
+        },
+        {
+          "title": "Purpose and recipients",
+          "text": "This data is used to review the request and answer you. It is sent to LEONARDCARS through WhatsApp when you choose to send the pre-filled message."
+        },
+        {
+          "title": "Retention and rights",
+          "text": "Data should be kept only as long as needed to process the request. Law 09-08 lets you request access, correction or objection by contacting LEONARDCARS."
+        }
+      ],
+      "ctaTitle": "Need clarification?",
+      "ctaText": "Call LEONARDCARS on +212 664 85 58 20 with any question about your data."
+    }
+  },
+  "Metadata": {
+    "home": {
+      "title": "Car rental at airports in Morocco | LEONARDCARS",
+      "description": "Request a rental with delivery or collection in Casablanca, Marrakech, Agadir, Tangier, Rabat or Fez."
+    },
+    "fleet": {
+      "title": "Cars available on request | LEONARDCARS",
+      "description": "Explore LEONARDCARS vehicles and request confirmed pricing, specifications and availability."
+    },
+    "airports": {
+      "title": "Car rental at airports | LEONARDCARS",
+      "description": "Prepare vehicle delivery or collection at six Moroccan airports presented by LEONARDCARS."
+    },
+    "services": {
+      "title": "Car rental services | LEONARDCARS",
+      "description": "Explore airport delivery, business solutions and long-term rental requests."
+    },
+    "business": {
+      "title": "Business car rental | LEONARDCARS",
+      "description": "Send a professional request and receive a tailored quote after review."
+    },
+    "longTerm": {
+      "title": "Long-term car rental | LEONARDCARS",
+      "description": "Prepare a longer rental request with individually confirmed terms."
+    },
+    "airportDelivery": {
+      "title": "Airport car delivery | LEONARDCARS",
+      "description": "Arrange vehicle delivery or collection with a confirmed meeting point."
+    },
+    "howItWorks": {
+      "title": "How does LEONARDCARS work?",
+      "description": "Explore each step from the rental request to final confirmation."
+    },
+    "about": {
+      "title": "About LEONARDCARS",
+      "description": "Learn about the positioning and commitments of LEONARDCARS rental service."
+    },
+    "faq": {
+      "title": "Frequently asked questions | LEONARDCARS",
+      "description": "Documents, airports, flight delays and confirmation: read useful answers."
+    },
+    "contact": {
+      "title": "Contact LEONARDCARS",
+      "description": "Send a question or contact request to LEONARDCARS."
+    },
+    "reservation": {
+      "title": "Rental request | LEONARDCARS",
+      "description": "Send your dates, airport and preferred vehicle for review."
+    },
+    "guides": {
+      "title": "Car rental guides for Morocco | LEONARDCARS",
+      "description": "Prepare your documents, airport arrival and vehicle choice."
+    },
+    "terms": {
+      "title": "Rental terms | LEONARDCARS",
+      "description": "Review the key points to check in your rental proposal and agreement."
+    },
+    "privacy": {
+      "title": "Privacy policy | LEONARDCARS",
+      "description": "Review how data related to LEONARDCARS requests is collected."
+    },
+    "vehicle": {
+      "title": "{vehicle} — rental request | LEONARDCARS",
+      "description": "Explore {vehicle} and request confirmed pricing, specifications and availability."
+    },
+    "airport": {
+      "title": "Car rental — {airport} | LEONARDCARS",
+      "description": "Request vehicle delivery or collection at {airport}."
+    }
+  },
+  "NotFound": {
+    "title": "This road leads nowhere",
+    "description": "The requested page cannot be found or is no longer available.",
+    "home": "Back to home"
+  }
+}
